@@ -1,6 +1,6 @@
-### Hi, I'm Ukkasha 👋
+Ukkasha Farqaleet.
 
-CS grad, now doing my postgrad at **CTARA, IIT Bombay**, where technology meets the problems people actually face on the ground. I want to build AI models that fix real-world problems.
+CS grad, now doing my postgrad at **CTARA, IIT Bombay**, where I learn actual ground realities and technological interventions to solve them. And so, I build AI models that fix real-world problems.
 
 **What I'm working on**
 - **Nigehdasht Academy** (co-founder, 2024–): an online parenting and counselling platform I run with my mom. 400+ parents taught, 100+ clients counselled, 5 courses, a team of 6. I built [nigehdasht.com](https://nigehdasht.com): a bilingual (English/Urdu) course platform on Supabase (PostgreSQL, Auth, row-level security, Edge Functions) with a private classroom, quizzes, progress tracking, counsellor bookings and a blog.
